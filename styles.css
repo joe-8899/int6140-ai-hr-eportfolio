@@ -87,7 +87,18 @@ h1,h2,h3,p{margin-top:0}
 .evidence .ref{color:#b8d6ff}
 .skills{margin-top:72px}
 .skills h3{margin:0 0 22px}
+.skills-display{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;align-items:stretch}
+.skill-radar{display:flex;flex-direction:column;justify-content:center;min-width:0;margin:0;padding:18px;background:var(--paper);border:1px solid #e2e5ea;border-radius:22px}
+.skill-radar svg{display:block;width:min(100%,480px);height:auto;margin:auto}
+.radar-grid path{stroke:#c4cfdd;stroke-width:1.5}
+.radar-field{fill:rgba(37,86,138,.13);stroke:var(--blue);stroke-width:3}
+.radar-points circle{fill:#fff;stroke:var(--blue);stroke-width:3}
+.radar-core{fill:var(--blue)}
+.radar-center{fill:#fff;font:700 22px var(--sans)}
+.radar-labels{fill:var(--ink);font:700 16px var(--sans)}
+.skill-radar figcaption{margin:2px 8px 8px;color:#59616e;font-size:12px;line-height:1.7;text-align:center}
 .skill-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.skills-display .skill-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 .skill-list div{min-height:190px;padding:26px 22px;background:var(--paper);border:1px solid #e2e5ea;border-radius:18px;counter-increment:skill}
 .skill-list div::before{content:'0' counter(skill);display:block;margin-bottom:24px;color:var(--blue);font-size:12px;font-weight:750;letter-spacing:.1em}
 .skill-list{counter-reset:skill}
@@ -183,6 +194,8 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
   .section{padding:86px 0 94px}
   .section-head{margin-bottom:34px}
   .columns{gap:32px;margin:46px 0}
+  .skills-display{grid-template-columns:1fr}
+  .skill-radar{max-width:560px}
   .design-grid{margin-top:32px}
   .sources .section-head{display:block}
   .sources .section-head .download{margin-top:22px}
@@ -206,6 +219,9 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
   .evidence>div+div{margin-top:20px;padding:20px 0 0;border:0;border-top:1px solid #505a68}
   .evidence span{font-size:64px}
   .skill-list,.steps,.reflect-steps,.case-pair,.timeline{grid-template-columns:1fr}
+  .skills-display .skill-list{grid-template-columns:1fr}
+  .radar-labels{font-size:23px}
+  .radar-center{font-size:28px}
   .skill-list div,.steps>div{min-height:0}
   .skill-list div::before{margin-bottom:15px}
   .design-note,.practice-artifact,.disclosure{padding:25px}
@@ -226,7 +242,7 @@ footer a{color:var(--blue);font-weight:700;text-decoration:none}
   .hero-aside,.card,.evidence,.skill-list div,.steps>div,.design-note,.quote,.reflect-steps>div,.practice-artifact,.timeline>div,.references li,.disclosure{background:#fff;color:#111;box-shadow:none;border:1px solid #aaa;border-radius:0;margin:8px 0;padding:10px}
   .hero-aside p,.evidence p:not(.caption),.quote p,.reflect-steps p,.case-pair p,.practice-artifact .caption{color:#111!important}
   .hero-aside strong{margin:0}.hero-meta{margin:8px 0}
-  .skill-list,.steps,.timeline{display:block}.skill-list div,.steps>div,.timeline>div{min-height:0}
+  .skills-display{display:block}.skill-radar{max-width:260px;margin:8px auto}.skill-list,.steps,.timeline{display:block}.skill-list div,.steps>div,.timeline>div{min-height:0}
   .sim-bars i{border:1px solid #555;background:#aaa!important}
   .case-pair{display:block}.case-pair p{background:#fff;color:#111}
   .section-head{margin-bottom:10px}.references li{break-inside:avoid}
