@@ -99,12 +99,18 @@ h1,h2,h3,p{margin-top:0}
 .skill-radar{display:flex;flex-direction:column;justify-content:center;min-width:0;margin:0;padding:18px;background:var(--paper);border:1px solid #e2e5ea;border-radius:22px}
 .skill-radar svg{display:block;width:min(100%,480px);height:auto;margin:auto}
 .radar-grid path{stroke:#c4cfdd;stroke-width:1.5}
-.radar-field{fill:rgba(37,86,138,.13);stroke:var(--blue);stroke-width:3}
-.radar-points circle{fill:#fff;stroke:var(--blue);stroke-width:3}
+.radar-target{fill:rgba(37,86,138,.11);stroke:var(--blue);stroke-width:3;stroke-linejoin:round}
+.radar-current{fill:rgba(167,80,30,.11);stroke:#a7501e;stroke-width:3;stroke-dasharray:8 6;stroke-linejoin:round}
+.radar-target-points circle{fill:var(--blue);stroke:#fff;stroke-width:2}
+.radar-current-points circle{fill:#fff;stroke:#a7501e;stroke-width:3}
 .radar-core{fill:var(--blue)}
-.radar-center{fill:#fff;font:700 22px var(--sans)}
+.radar-center{fill:#fff;font:700 17px var(--sans)}
 .radar-labels{fill:var(--ink);font:700 16px var(--sans)}
 .skill-radar figcaption{margin:2px 8px 8px;color:#59616e;font-size:12px;line-height:1.7;text-align:center}
+.radar-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 20px;margin:0 0 8px;color:#333b47;font-weight:700}
+.radar-legend span{display:inline-flex;align-items:center;gap:7px}
+.radar-legend span::before{content:"";display:inline-block;width:24px;border-top:3px solid var(--blue)}
+.radar-legend .current::before{border-color:#a7501e;border-top-style:dashed}
 .skill-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .skills-display .skill-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 .skill-list div{min-height:190px;padding:26px 22px;background:var(--paper);border:1px solid #e2e5ea;border-radius:18px;counter-increment:skill}
@@ -112,6 +118,7 @@ h1,h2,h3,p{margin-top:0}
 .skill-list{counter-reset:skill}
 .skill-list b,.skill-list span{display:block}
 .skill-list b{margin-bottom:10px;color:var(--ink);font-size:17px}
+.skill-list b small{display:block;margin-top:4px;color:var(--blue);font-size:14px;font-variant-numeric:tabular-nums}
 .skill-list span{color:#535b66;font-size:14px;line-height:1.72}
 .skills>.caption{margin:16px 0 0}
 #design{background:var(--paper)}
